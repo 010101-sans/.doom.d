@@ -74,3 +74,13 @@
 ;;
 ;; You can also try 'gd' (or 'C-c c d') to jump to their definition and see how
 ;; they are implemented.
+
+;; My additions
+
+;; Search path(s) for projectile
+(setq projectile-project-search-path '(("D:/Coding With VS Code/Sanskar")))
+
+;; keybinding for shell
+(map! :leader
+      "o e" (lambda () (interactive) (shell) (delete-other-windows))
+      "o E" (lambda () (interactive) (let ((buf (shell))) (display-buffer buf '((display-buffer-below-selected) (window-height . 0.5))))))
